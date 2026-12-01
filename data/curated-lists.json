@@ -101,15 +101,15 @@
       "B0GYGB8YY6",
       "B0FLTBZ6Z8",
       "B0D5J5N2NX",
+      "B0HL7L6ZRV",
       "B09WW25BN4",
       "B0CMRPWYMM",
       "B0DFDJ2WRH",
       "B0H7XR2Y24",
       "B0FT436XHX",
-      "B00VXXUFYO",
-      "B0DD4KMN16"
+      "B00VXXUFYO"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-history-audiobooks",
@@ -195,6 +195,7 @@
       "B0GRG9PFCR",
       "B0GYZVCBZW",
       "B07D5L32G2",
+      "B0774YJXLN",
       "B0DJFWGKYH",
       "B07YCS34V9",
       "B00JJ6LHQM",
@@ -205,10 +206,9 @@
       "B0G99YZJ16",
       "B0B8M2CLDB",
       "B0DC17CNXH",
-      "B082VK6Q8G",
-      "B0CZPYM8Q4"
+      "B082VK6Q8G"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-romance-audiobooks",
@@ -297,7 +297,7 @@
       "B09312MBGR",
       "B08RZDVD7R"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-science-fiction-for-credits",
@@ -336,7 +336,7 @@
       "B07JCB9PM6",
       "B0HK57CS9N"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-mystery-for-credits",
@@ -344,6 +344,7 @@
     "description": "Top 30 mystery audiobooks ranked by Value Score.",
     "category": "Mystery",
     "bookAsins": [
+      "B0HL7L6ZRV",
       "B0BYFNFQY4",
       "B0H9SV4J4Y",
       "B0GGBZJ2HW",
@@ -372,10 +373,9 @@
       "B0C1KLQ3QS",
       "B0D75BN3W2",
       "B0D5TP5DPQ",
-      "B0H5RK6P8J",
-      "B0H7G135SQ"
+      "B0H5RK6P8J"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-romance-for-credits",
@@ -414,7 +414,7 @@
       "B0DWTPKQNK",
       "B0F6DC48H6"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-history-for-credits",
@@ -453,7 +453,7 @@
       "B00CZGI1O4",
       "B07LGFGPMJ"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-biography-for-credits",
@@ -492,7 +492,7 @@
       "1474619754",
       "B08358R3T1"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-business-for-credits",
@@ -504,6 +504,7 @@
       "B00UY842O8",
       "B0GNVNNPS7",
       "B00H9JEIDA",
+      "B0D5SBJ933",
       "B00ECGLKLG",
       "B082VK6Q8G",
       "B0GLPY7NRS",
@@ -528,10 +529,9 @@
       "B07KRNNLFF",
       "B08JJQW9TR",
       "B00WYDJ2YQ",
-      "B005V0QI82",
-      "B075TDNBYW"
+      "B005V0QI82"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-thriller-for-credits",
@@ -539,6 +539,7 @@
     "description": "Top 30 thriller audiobooks ranked by Value Score.",
     "category": "Thriller",
     "bookAsins": [
+      "B0HL7L6ZRV",
       "B0BYFNFQY4",
       "B0H9SV4J4Y",
       "B0GGBZJ2HW",
@@ -567,10 +568,9 @@
       "B0D5TP5DPQ",
       "B0H5RK6P8J",
       "B0H7G135SQ",
-      "B0C5YLDVBD",
-      "B005PMU12U"
+      "B0C5YLDVBD"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   },
   {
     "slug": "best-classic-for-credits",
@@ -609,6 +609,6 @@
       "B0FPBGYTD6",
       "B0FW6NVNQK"
     ],
-    "updatedAt": "2026-11-29"
+    "updatedAt": "2026-12-01"
   }
 ]
