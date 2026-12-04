@@ -109,7 +109,7 @@
       "B0H7XR2Y24",
       "B0FT436XHX"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-history-audiobooks",
@@ -208,7 +208,7 @@
       "B0DC17CNXH",
       "B082VK6Q8G"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-romance-audiobooks",
@@ -297,7 +297,7 @@
       "B09312MBGR",
       "B08RZDVD7R"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-science-fiction-for-credits",
@@ -336,7 +336,7 @@
       "B07JCB9PM6",
       "B0HK57CS9N"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-mystery-for-credits",
@@ -345,8 +345,10 @@
     "category": "Mystery",
     "bookAsins": [
       "B0HL7L6ZRV",
+      "B0HRB8M8S8",
       "B0BYFNFQY4",
       "B0H9SV4J4Y",
+      "B0DD4HFHMS",
       "B0GGBZJ2HW",
       "B0G15PYH63",
       "B0GK35DRY4",
@@ -371,11 +373,9 @@
       "B0HQFHK7CV",
       "B0HPDX17DP",
       "B0C1KLQ3QS",
-      "B0D75BN3W2",
-      "B0D5TP5DPQ",
-      "B0H5RK6P8J"
+      "B0D75BN3W2"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-romance-for-credits",
@@ -414,7 +414,7 @@
       "B0DWTPKQNK",
       "B0F6DC48H6"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-history-for-credits",
@@ -453,7 +453,7 @@
       "B00CZGI1O4",
       "B07LGFGPMJ"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-biography-for-credits",
@@ -492,7 +492,7 @@
       "1474619754",
       "B08358R3T1"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-business-for-credits",
@@ -531,7 +531,7 @@
       "B00WYDJ2YQ",
       "B005V0QI82"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-thriller-for-credits",
@@ -540,8 +540,10 @@
     "category": "Thriller",
     "bookAsins": [
       "B0HL7L6ZRV",
+      "B0HRB8M8S8",
       "B0BYFNFQY4",
       "B0H9SV4J4Y",
+      "B0DD4HFHMS",
       "B0GGBZJ2HW",
       "B0G15PYH63",
       "B0GK35DRY4",
@@ -566,11 +568,9 @@
       "B0C1KLQ3QS",
       "B0D75BN3W2",
       "B0D5TP5DPQ",
-      "B0H5RK6P8J",
-      "B0H7G135SQ",
-      "B0C5YLDVBD"
+      "B0HL7R3515"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "best-classic-for-credits",
@@ -609,6 +609,6 @@
       "B09MDJCX41",
       "B0FPBGYTD6"
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   }
 ]
