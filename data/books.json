@@ -34105,6 +34105,32 @@
     "adjustedValueScore": 46.49
   },
   {
+    "asin": "B006H4YPDG",
+    "title": "The Shadow World",
+    "author": "Andrew Feinstein",
+    "narrator": "Gildart Jackson",
+    "runtimeMinutes": 1502,
+    "price": 15.4,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 6,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41m6NxFy6UL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B006H4YPDG",
+    "categories": [
+      "Politics & Social Sciences",
+      "Politics & Government",
+      "Freedom & Security"
+    ],
+    "releaseDate": "2011-12-05",
+    "publisher": "Tantor Audio",
+    "description": "\"The Shadow World\" by Andrew Feinstein is a 25-hour Politics & Social Sciences epic. rated 4.0/5 with 6 listener reviews. priced at $15.40 — above a single credit ($0.62/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 6.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 25,
+    "valueScore": 6.5,
+    "costPerHour": 0.62,
+    "creditWorth": 1.03,
+    "adjustedValueScore": 12.65
+  },
+  {
     "asin": "B07LBMY4JR",
     "title": "Instauration",
     "author": "Sarah Lyons Fleming",
@@ -36449,6 +36475,32 @@
     "costPerHour": 0.64,
     "creditWorth": 1.11,
     "adjustedValueScore": 15.61
+  },
+  {
+    "asin": "B0CL5M4RGM",
+    "title": "Germany in the World",
+    "author": "David Blackbourn",
+    "narrator": "Peter Noble",
+    "runtimeMinutes": 2208,
+    "price": 23.45,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 5,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51ipYF4AkDL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0CL5M4RGM",
+    "categories": [
+      "History",
+      "Europe",
+      "Germany"
+    ],
+    "releaseDate": "2023-10-24",
+    "publisher": "Tantor Audio",
+    "description": "\"Germany in the World\" by David Blackbourn is a 37-hour History epic. rated 4.0/5 with 5 listener reviews. priced at $23.45 — above a single credit ($0.64/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 6.3/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 36.8,
+    "valueScore": 6.28,
+    "costPerHour": 0.64,
+    "creditWorth": 1.57,
+    "adjustedValueScore": 11.25
   },
   {
     "asin": "B003WVNWU4",
@@ -43923,6 +43975,32 @@
     "valueScore": 5.71,
     "costPerHour": 0.88,
     "creditWorth": 1,
+    "adjustedValueScore": 3.96
+  },
+  {
+    "asin": "B0H37MCTX5",
+    "title": "Afterlives of the Plantation",
+    "author": "Jarvis C. McInnis",
+    "narrator": "Wayne M. Lane",
+    "runtimeMinutes": 1006,
+    "price": 14.69,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/515ipsKTPHL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0H37MCTX5",
+    "categories": [
+      "Business & Careers",
+      "History",
+      "Americas"
+    ],
+    "releaseDate": "2026-05-28",
+    "publisher": "University Press Audiobooks",
+    "description": "\"Afterlives of the Plantation\" by Jarvis C. McInnis is a 16.8-hour Business & Careers listen. rated 5.0/5 with 1 listener reviews. priced at $14.69 ($0.87/hour) — cheaper than spending a credit. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 5.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 16.8,
+    "valueScore": 5.71,
+    "costPerHour": 0.88,
+    "creditWorth": 0.98,
     "adjustedValueScore": 3.96
   },
   {
@@ -53117,6 +53195,32 @@
     "adjustedValueScore": 11.93
   },
   {
+    "asin": "B0HVN4HHS6",
+    "title": "The Sunset World",
+    "author": "Russ Mitchell",
+    "narrator": "Bobby Garrison",
+    "runtimeMinutes": 1046,
+    "price": 16.84,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51g26Hy5qqL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HVN4HHS6",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "releaseDate": "2026-12-11",
+    "publisher": "Happycrow Publishing",
+    "description": "\"The Sunset World\" by Russ Mitchell is a 17.4-hour Science Fiction & Fantasy listen. rated 5.0/5 with 2 listener reviews. priced at $16.84 — above a single credit ($0.97/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 5.2/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 17.4,
+    "valueScore": 5.18,
+    "costPerHour": 0.97,
+    "creditWorth": 1.13,
+    "adjustedValueScore": 5.69
+  },
+  {
     "asin": "B002UZMLXM",
     "title": "The Name of the Wind",
     "author": "Patrick Rothfuss",
@@ -54779,6 +54883,32 @@
     "costPerHour": 0.98,
     "creditWorth": 1.47,
     "adjustedValueScore": 16.81
+  },
+  {
+    "asin": "1629976415",
+    "title": "Language Families of the World",
+    "author": "John McWhorter, The Great Courses",
+    "narrator": "John McWhorter",
+    "runtimeMinutes": 954,
+    "price": 14.03,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 201,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51-oienn8oL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/1629976415",
+    "categories": [
+      "History",
+      "Ancient",
+      "Politics & Social Sciences"
+    ],
+    "releaseDate": "2019-02-01",
+    "publisher": "The Great Courses",
+    "description": "\"Language Families of the World\" by John McWhorter, The Great Courses is a 15.9-hour History listen. rated 4.5/5 with 201 listener reviews. priced at $14.03 ($0.88/hour) — cheaper than spending a credit. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 5.1/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 15.9,
+    "valueScore": 5.1,
+    "costPerHour": 0.88,
+    "creditWorth": 0.94,
+    "adjustedValueScore": 27.07
   },
   {
     "asin": "B002V5CWOY",
@@ -63174,6 +63304,32 @@
     "adjustedValueScore": 14.96
   },
   {
+    "asin": "B0BJXV3M3T",
+    "title": "Cave 13",
+    "author": "Jonathan Maberry",
+    "narrator": "Ray Porter",
+    "runtimeMinutes": 1165,
+    "price": 18.33,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 200,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51HUSW2l+lL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0BJXV3M3T",
+    "categories": [
+      "Literature & Fiction",
+      "Genre Fiction",
+      "War & Military"
+    ],
+    "releaseDate": "2023-08-29",
+    "publisher": "Macmillan Audio",
+    "description": "\"Cave 13\" by Jonathan Maberry is a 19.4-hour Literature & Fiction listen. rated 4.5/5 with 200 listener reviews. priced at $18.33 — above a single credit ($0.94/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 4.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 19.4,
+    "valueScore": 4.77,
+    "costPerHour": 0.94,
+    "creditWorth": 1.23,
+    "adjustedValueScore": 25.3
+  },
+  {
     "asin": "B0B9FPHBD6",
     "title": "Twisted Lies",
     "author": "Ana Huang",
@@ -65764,6 +65920,32 @@
     "costPerHour": 1.07,
     "creditWorth": 0.96,
     "adjustedValueScore": 3.23
+  },
+  {
+    "asin": "B0HTCL7HGM",
+    "title": "Lucy and the World Egg: A Monster-Taming LitRPG Adventure: Guardian Tamers Online Book 1",
+    "author": "Jayce Winters",
+    "narrator": "Persephone Paige, Matthew Leonydus",
+    "runtimeMinutes": 1127,
+    "price": 18.15,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51okAEpL1gL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HTCL7HGM",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Dragons & Mythical Creatures"
+    ],
+    "releaseDate": "2026-11-30",
+    "publisher": "PaperJam Books LLC",
+    "description": "\"Lucy and the World Egg: A Monster-Taming LitRPG Adventure: Guardian Tamers Online Book 1\" by Jayce Winters is a 18.8-hour Science Fiction & Fantasy listen. rated 4.5/5 with 2 listener reviews. priced at $18.15 — above a single credit ($0.97/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 4.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 18.8,
+    "valueScore": 4.66,
+    "costPerHour": 0.97,
+    "creditWorth": 1.21,
+    "adjustedValueScore": 5.12
   },
   {
     "asin": "0063033909",
@@ -72129,6 +72311,32 @@
     "costPerHour": 1.01,
     "creditWorth": 0.93,
     "adjustedValueScore": 16.8
+  },
+  {
+    "asin": "B002V1PKRY",
+    "title": "The Last Stand of the Tin Can Sailors",
+    "author": "James D. Hornfischer",
+    "narrator": "Barrett Whitener",
+    "runtimeMinutes": 991,
+    "price": 18.61,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 197,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51VwFOWGgCL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B002V1PKRY",
+    "categories": [
+      "History",
+      "Americas",
+      "Military"
+    ],
+    "releaseDate": "2004-02-12",
+    "publisher": "Random House Audio",
+    "description": "\"The Last Stand of the Tin Can Sailors\" by James D. Hornfischer is a 16.5-hour History listen. rated 5.0/5 with 197 listener reviews. priced at $18.61 — above a single credit ($1.13/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 4.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 16.5,
+    "valueScore": 4.44,
+    "costPerHour": 1.13,
+    "creditWorth": 1.24,
+    "adjustedValueScore": 23.48
   },
   {
     "asin": "B002V0M190",
@@ -96900,6 +97108,32 @@
     "adjustedValueScore": 24.98
   },
   {
+    "asin": "B0BG9238KD",
+    "title": "Finding Hope in the Lived Experience of Psychosis",
+    "author": "Patte Randal, Josephine Stanton",
+    "narrator": "Patte Randal, Josephine Stanton",
+    "runtimeMinutes": 654,
+    "price": 14.14,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 3,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41b3mweTYsL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0BG9238KD",
+    "categories": [
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Mental Health"
+    ],
+    "releaseDate": "2022-09-26",
+    "publisher": "Randal & Stanton",
+    "description": "\"Finding Hope in the Lived Experience of Psychosis\" by Patte Randal, Josephine Stanton is a 10.9-hour Health & Wellness listen. rated 5.0/5 with 3 listener reviews. priced at $14.14 ($1.30/hour) — cheaper than spending a credit. A dependable choice worth checking against your own listening taste. Our Value Score of 3.9/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 10.9,
+    "valueScore": 3.85,
+    "costPerHour": 1.3,
+    "creditWorth": 0.95,
+    "adjustedValueScore": 5.34
+  },
+  {
     "asin": "B01DYO4QRQ",
     "title": "A Court of Mist and Fury",
     "author": "Sarah J. Maas",
@@ -103576,6 +103810,32 @@
     "adjustedValueScore": 6.67
   },
   {
+    "asin": "1549173480",
+    "title": "Hero of Two Worlds",
+    "author": "Mike Duncan",
+    "narrator": "Mike Duncan",
+    "runtimeMinutes": 1040,
+    "price": 23.27,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 357,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51b2EsJVguL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/1549173480",
+    "categories": [
+      "Biographies & Memoirs",
+      "Historical",
+      "History"
+    ],
+    "releaseDate": "2021-08-24",
+    "publisher": "PublicAffairs",
+    "description": "\"Hero of Two Worlds\" by Mike Duncan is a 17.3-hour Biographies & Memoirs listen. rated 5.0/5 with 357 listener reviews. priced at $23.27 — above a single credit ($1.35/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 3.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 17.3,
+    "valueScore": 3.72,
+    "costPerHour": 1.34,
+    "creditWorth": 1.56,
+    "adjustedValueScore": 21.88
+  },
+  {
     "asin": "B002V00YSK",
     "title": "The Book Thief",
     "author": "Markus Zusak",
@@ -107351,6 +107611,32 @@
     "costPerHour": 1.37,
     "creditWorth": 1.02,
     "adjustedValueScore": 11.44
+  },
+  {
+    "asin": "B0HVQZJ178",
+    "title": "Rebuild the World: Michigan: Post-Apocalyptic City-Building GameLit Book 3",
+    "author": "Justin Marks",
+    "narrator": "Brad Derry",
+    "runtimeMinutes": 903,
+    "price": 20.64,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51F2iY-JaLL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HVQZJ178",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Science Fiction",
+      "Post-Apocalyptic"
+    ],
+    "releaseDate": "2026-12-12",
+    "publisher": "Royal Guard Publishing LLC",
+    "description": "\"Rebuild the World: Michigan: Post-Apocalyptic City-Building GameLit Book 3\" by Justin Marks is a 15.1-hour Science Fiction & Fantasy listen. rated 5.0/5 with 1 listener reviews. priced at $20.64 — above a single credit ($1.37/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 3.6/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 15.1,
+    "valueScore": 3.65,
+    "costPerHour": 1.37,
+    "creditWorth": 1.38,
+    "adjustedValueScore": 2.53
   },
   {
     "asin": "B0055274U2",
@@ -111771,6 +112057,32 @@
     "costPerHour": 1.26,
     "creditWorth": 0.93,
     "adjustedValueScore": 9.9
+  },
+  {
+    "asin": "B00JEKVZKQ",
+    "title": "Dust World",
+    "author": "B. V. Larson",
+    "narrator": "Mark Boyett",
+    "runtimeMinutes": 782,
+    "price": 16.43,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 239,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51Ni8M-nypL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B00JEKVZKQ",
+    "categories": [
+      "Mystery, Thriller & Suspense",
+      "Thriller & Suspense",
+      "Technothrillers"
+    ],
+    "releaseDate": "2014-05-27",
+    "publisher": "Audible Studios",
+    "description": "\"Dust World\" by B. V. Larson is a 13.0-hour Mystery, Thriller & Suspense listen. rated 4.5/5 with 239 listener reviews. priced at $16.43 — above a single credit ($1.26/hour), so a credit saves you money. Thriller and mystery listeners will find plenty of pull here. Our Value Score of 3.6/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 13,
+    "valueScore": 3.57,
+    "costPerHour": 1.26,
+    "creditWorth": 1.1,
+    "adjustedValueScore": 19.57
   },
   {
     "asin": "B01AKQ5LCK",
@@ -118778,6 +119090,58 @@
     "adjustedValueScore": 2.41
   },
   {
+    "asin": "B0HPH83Q7F",
+    "title": "Inflammation Fix: Root-Cause Healing in a Symptom-Chasing World",
+    "author": "Judy Cho",
+    "narrator": "Laura Snyder, Judy Cho",
+    "runtimeMinutes": 927,
+    "price": 22.25,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41i3uAX2frL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HPH83Q7F",
+    "categories": [
+      "Health & Wellness",
+      "Alternative & Complementary Medicine",
+      "Physical Illness & Disease"
+    ],
+    "releaseDate": "2026-12-08",
+    "publisher": "Nutrition with Judy",
+    "description": "\"Inflammation Fix: Root-Cause Healing in a Symptom-Chasing World\" by Judy Cho is a 15.5-hour Health & Wellness listen. rated 5.0/5 with 1 listener reviews. priced at $22.25 — above a single credit ($1.44/hour), so a credit saves you money. With strong ratings and serious runtime, this one rewards committed listeners. Our Value Score of 3.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 15.5,
+    "valueScore": 3.47,
+    "costPerHour": 1.44,
+    "creditWorth": 1.49,
+    "adjustedValueScore": 2.41
+  },
+  {
+    "asin": "1982623136",
+    "title": "Dutch Girl",
+    "author": "Robert Matzen",
+    "narrator": "Tavia Gilbert",
+    "runtimeMinutes": 642,
+    "price": 13.89,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 214,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51Z62mqpNmL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/1982623136",
+    "categories": [
+      "Biographies & Memoirs",
+      "Entertainment & Celebrities",
+      "History"
+    ],
+    "releaseDate": "2019-04-15",
+    "publisher": "Blackstone Publishing",
+    "description": "\"Dutch Girl\" by Robert Matzen is a 10.7-hour Biographies & Memoirs listen. rated 4.5/5 with 214 listener reviews. priced at $13.89 ($1.30/hour) — cheaper than spending a credit. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 3.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 10.7,
+    "valueScore": 3.47,
+    "costPerHour": 1.3,
+    "creditWorth": 0.93,
+    "adjustedValueScore": 18.64
+  },
+  {
     "asin": "B0F1DQ52N6",
     "title": "The Stone Sky",
     "author": "N.K. Jemisin",
@@ -119588,6 +119952,32 @@
     "costPerHour": 1.16,
     "creditWorth": 0.99,
     "adjustedValueScore": 3.8
+  },
+  {
+    "asin": "B0HPBW4XPN",
+    "title": "Blood of the Bastion",
+    "author": "Evan Dicken",
+    "narrator": "Tom Alexander",
+    "runtimeMinutes": 698,
+    "price": 16.82,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 8,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51Wf3Dg80pL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HPBW4XPN",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Military"
+    ],
+    "releaseDate": "2026-11-14",
+    "publisher": "Black Library",
+    "description": "\"Blood of the Bastion\" by Evan Dicken is a 11.6-hour Science Fiction & Fantasy listen. rated 5.0/5 with 8 listener reviews. priced at $16.82 — above a single credit ($1.45/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 3.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.6,
+    "valueScore": 3.46,
+    "costPerHour": 1.45,
+    "creditWorth": 1.13,
+    "adjustedValueScore": 7.6
   },
   {
     "asin": "0593457579",
@@ -127325,6 +127715,32 @@
     "costPerHour": 1.49,
     "creditWorth": 0.96,
     "adjustedValueScore": 3.69
+  },
+  {
+    "asin": "B0HTLMMRJH",
+    "title": "Paladin of the New World 3",
+    "author": "Dante King, Simon Crow",
+    "narrator": "Crystal Crist, Richard Brock",
+    "runtimeMinutes": 677,
+    "price": 16.77,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 10,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51C7LeEgXwL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HTLMMRJH",
+    "categories": [
+      "Literature & Fiction",
+      "Action & Adventure",
+      "War & Military"
+    ],
+    "releaseDate": "2026-12-02",
+    "publisher": "Royal Guard Publishing LLC",
+    "description": "\"Paladin of the New World 3\" by Dante King, Simon Crow is a 11.3-hour Literature & Fiction listen. rated 5.0/5 with 10 listener reviews. priced at $16.77 — above a single credit ($1.48/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 3.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.3,
+    "valueScore": 3.36,
+    "costPerHour": 1.49,
+    "creditWorth": 1.12,
+    "adjustedValueScore": 8.06
   },
   {
     "title": "Live Laugh Love",
@@ -143503,6 +143919,32 @@
     "adjustedValueScore": 6.97
   },
   {
+    "asin": "B0G61C956L",
+    "title": "I Predict",
+    "author": "Thomas Horn, Joel Richardson, Mark Biltz, Carl Gallups, Josh Tolley, Derek Gilbert, Josh Peck, Larry Spargimino, Troy Anderson, Gordon McDonald",
+    "narrator": "Treg Monty",
+    "runtimeMinutes": 619,
+    "price": 16.29,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51It1l1tN6L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0G61C956L",
+    "categories": [
+      "Religion & Spirituality",
+      "Christianity",
+      "Bibles & Bible Study"
+    ],
+    "releaseDate": "2025-12-09",
+    "publisher": "Defender",
+    "description": "\"I Predict\" by Thomas Horn, Joel Richardson, Mark Biltz, Carl Gallups, Josh Tolley, Derek Gilbert, Josh Peck, Larry Spargimino, Troy Anderson, Gordon McDonald is a 10.3-hour Religion & Spirituality listen. rated 5.0/5 with 1 listener reviews. priced at $16.29 — above a single credit ($1.58/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 3.2/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 10.3,
+    "valueScore": 3.17,
+    "costPerHour": 1.58,
+    "creditWorth": 1.09,
+    "adjustedValueScore": 2.2
+  },
+  {
     "asin": "B0D63FJ2ZK",
     "title": "1984",
     "author": "George Orwell",
@@ -153974,6 +154416,57 @@
     "adjustedValueScore": 7.36
   },
   {
+    "asin": "B0H3KW1M71",
+    "title": "Celle qui sait. Le thriller phénomène international",
+    "author": "Riley Sager, Dominique Haas — Translator",
+    "narrator": "Joséphine Demay, Julie Pouillon",
+    "runtimeMinutes": 809,
+    "price": 21.94,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51qXedSomtL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0H3KW1M71",
+    "categories": [
+      "Mystery, Thriller & Suspense",
+      "Thriller & Suspense"
+    ],
+    "releaseDate": "2026-07-03",
+    "publisher": "Cascades",
+    "description": "\"Celle qui sait. Le thriller phénomène international\" by Riley Sager, Dominique Haas — Translator is a 13.5-hour Mystery, Thriller & Suspense listen. rated 5.0/5 with 2 listener reviews. priced at $21.94 — above a single credit ($1.63/hour), so a credit saves you money. Thriller and mystery listeners will find plenty of pull here. Our Value Score of 3.1/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 13.5,
+    "valueScore": 3.07,
+    "costPerHour": 1.63,
+    "creditWorth": 1.47,
+    "adjustedValueScore": 3.37
+  },
+  {
+    "asin": "B0HLV5ZD4F",
+    "title": "Isekai Tensei: Recruited to Another World Volume 5",
+    "author": "Kenichi, Andria Cheng-McKnight - Translator — Translator",
+    "narrator": "Zac Katz-Stein",
+    "runtimeMinutes": 516,
+    "price": 14.02,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51bWqIrZVBL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HLV5ZD4F",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseDate": "2026-12-22",
+    "publisher": "Dreamscape Media",
+    "description": "\"Isekai Tensei: Recruited to Another World Volume 5\" by Kenichi, Andria Cheng-McKnight - Translator — Translator is a 8.6-hour Science Fiction & Fantasy listen. rated 5.0/5 with 1 listener reviews. priced at $14.02 ($1.63/hour) — cheaper than spending a credit. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 3.1/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 8.6,
+    "valueScore": 3.07,
+    "costPerHour": 1.63,
+    "creditWorth": 0.94,
+    "adjustedValueScore": 2.13
+  },
+  {
     "asin": "B01GF2SFY4",
     "title": "A Great Reckoning",
     "author": "Louise Penny",
@@ -156941,6 +157434,31 @@
     "adjustedValueScore": 9.26
   },
   {
+    "asin": "B07BHXDXW9",
+    "title": "The Celtic World",
+    "author": "The Great Courses",
+    "narrator": "Professor Jennifer Paxton PhD",
+    "runtimeMinutes": 772,
+    "price": 19.02,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 118,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51IT1YExLvL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B07BHXDXW9",
+    "categories": [
+      "History",
+      "Europe"
+    ],
+    "releaseDate": "2018-03-31",
+    "publisher": "The Great Courses",
+    "description": "\"The Celtic World\" by The Great Courses is a 12.9-hour History listen. rated 4.5/5 with 118 listener reviews. priced at $19.02 — above a single credit ($1.47/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 3.0/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 12.9,
+    "valueScore": 3.04,
+    "costPerHour": 1.48,
+    "creditWorth": 1.27,
+    "adjustedValueScore": 14.53
+  },
+  {
     "asin": "B002V8L8KU",
     "title": "The Battle of the Labyrinth",
     "author": "Rick Riordan",
@@ -159315,6 +159833,32 @@
     "costPerHour": 1.33,
     "creditWorth": 0.94,
     "adjustedValueScore": 4.86
+  },
+  {
+    "asin": "B073ZJWDRX",
+    "title": "Little Soldiers",
+    "author": "Lenora Chu",
+    "narrator": "Emily Woo Zeller",
+    "runtimeMinutes": 690,
+    "price": 17.16,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 20,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51MFgELf+jL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B073ZJWDRX",
+    "categories": [
+      "Biographies & Memoirs",
+      "Education & Learning",
+      "Education"
+    ],
+    "releaseDate": "2017-09-19",
+    "publisher": "Harper",
+    "description": "\"Little Soldiers\" by Lenora Chu is a 11.5-hour Biographies & Memoirs listen. rated 4.5/5 with 20 listener reviews. priced at $17.16 — above a single credit ($1.49/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 3.0/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.5,
+    "valueScore": 3.02,
+    "costPerHour": 1.49,
+    "creditWorth": 1.15,
+    "adjustedValueScore": 9.19
   },
   {
     "asin": "B09Q3DNCM1",
@@ -162185,6 +162729,32 @@
     "adjustedValueScore": 20.78
   },
   {
+    "asin": "1644650649",
+    "title": "Think like a Stoic",
+    "author": "Massimo Pigliucci, The Great Courses",
+    "narrator": "Professor Massimo Pigliucci",
+    "runtimeMinutes": 670,
+    "price": 16.82,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 58,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41LAmp-4dFL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/1644650649",
+    "categories": [
+      "Politics & Social Sciences",
+      "Law",
+      "Philosophy"
+    ],
+    "releaseDate": "2021-03-26",
+    "publisher": "The Great Courses",
+    "description": "\"Think like a Stoic\" by Massimo Pigliucci, The Great Courses is a 11.2-hour Politics & Social Sciences listen. rated 4.5/5 with 58 listener reviews. priced at $16.82 — above a single credit ($1.50/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 3.0/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.2,
+    "valueScore": 2.99,
+    "costPerHour": 1.51,
+    "creditWorth": 1.13,
+    "adjustedValueScore": 12.19
+  },
+  {
     "asin": "B082BHJMFF",
     "title": "The Martian",
     "author": "Andy Weir",
@@ -163323,6 +163893,32 @@
     "costPerHour": 1.51,
     "creditWorth": 1.25,
     "adjustedValueScore": 11.54
+  },
+  {
+    "asin": "B00D8J4Y9I",
+    "title": "Espionage and Covert Operations: A Global History",
+    "author": "Vejas Gabriel Liulevicius, The Great Courses",
+    "narrator": "Vejas Gabriel Liulevicius",
+    "runtimeMinutes": 739,
+    "price": 18.58,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 134,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41T05zoKXEL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B00D8J4Y9I",
+    "categories": [
+      "History",
+      "Military",
+      "Literature & Fiction"
+    ],
+    "releaseDate": "2013-07-08",
+    "publisher": "The Great Courses",
+    "description": "\"Espionage and Covert Operations: A Global History\" by Vejas Gabriel Liulevicius, The Great Courses is a 12.3-hour History listen. rated 4.5/5 with 134 listener reviews. priced at $18.58 — above a single credit ($1.51/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 3.0/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 12.3,
+    "valueScore": 2.98,
+    "costPerHour": 1.51,
+    "creditWorth": 1.24,
+    "adjustedValueScore": 14.62
   },
   {
     "asin": "B00A4OPH0U",
@@ -166991,6 +167587,32 @@
     "adjustedValueScore": 2.04
   },
   {
+    "asin": "B07HJ94V6W",
+    "title": "Epidemic",
+    "author": "Reid Wilson",
+    "narrator": "Jonathan Yen",
+    "runtimeMinutes": 715,
+    "price": 18.18,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 5,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51L0rXBfMpL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B07HJ94V6W",
+    "categories": [
+      "Health & Wellness",
+      "Medicine & Health Care Industry",
+      "Public Health"
+    ],
+    "releaseDate": "2018-10-02",
+    "publisher": "Tantor Audio",
+    "description": "\"Epidemic\" by Reid Wilson is a 11.9-hour Health & Wellness listen. rated 4.5/5 with 5 listener reviews. priced at $18.18 — above a single credit ($1.53/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 3.0/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.9,
+    "valueScore": 2.95,
+    "costPerHour": 1.53,
+    "creditWorth": 1.22,
+    "adjustedValueScore": 5.29
+  },
+  {
     "asin": "1984845349",
     "title": "Malibu Rising",
     "author": "Taylor Jenkins Reid",
@@ -168304,6 +168926,58 @@
     "costPerHour": 1.7,
     "creditWorth": 1.17,
     "adjustedValueScore": 6.46
+  },
+  {
+    "asin": "B01CF5FI7W",
+    "title": "Warren Buffett's Ground Rules",
+    "author": "Jeremy C. Miller",
+    "narrator": "Tom Perkins",
+    "runtimeMinutes": 611,
+    "price": 15.58,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 23,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51GWYqIXTCL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B01CF5FI7W",
+    "categories": [
+      "Biographies & Memoirs",
+      "Professionals & Academics",
+      "Business"
+    ],
+    "releaseDate": "2016-04-26",
+    "publisher": "Harper Business",
+    "description": "\"Warren Buffett's Ground Rules\" by Jeremy C. Miller is a 10.2-hour Biographies & Memoirs listen. rated 4.5/5 with 23 listener reviews. priced at $15.58 — above a single credit ($1.53/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.9/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 10.2,
+    "valueScore": 2.94,
+    "costPerHour": 1.53,
+    "creditWorth": 1.04,
+    "adjustedValueScore": 9.34
+  },
+  {
+    "asin": "B0H7XQF94B",
+    "title": "The Devil's Brigade",
+    "author": "Patrick Larsimont",
+    "narrator": "David Monteath",
+    "runtimeMinutes": 596,
+    "price": 16.91,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 3,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51J9qx-yIwL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0H7XQF94B",
+    "categories": [
+      "Literature & Fiction",
+      "Genre Fiction",
+      "War & Military"
+    ],
+    "releaseDate": "2026-10-21",
+    "publisher": "Boldwood Books",
+    "description": "\"The Devil's Brigade\" by Patrick Larsimont is a 9.9-hour Literature & Fiction listen. rated 5.0/5 with 3 listener reviews. priced at $16.91 — above a single credit ($1.71/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 2.9/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 9.9,
+    "valueScore": 2.94,
+    "costPerHour": 1.7,
+    "creditWorth": 1.13,
+    "adjustedValueScore": 4.08
   },
   {
     "asin": "0062939505",
@@ -171170,6 +171844,32 @@
     "costPerHour": 1.72,
     "creditWorth": 1.53,
     "adjustedValueScore": 6.7
+  },
+  {
+    "asin": "B0BYB5SJZT",
+    "title": "Among the Braves",
+    "author": "Shibani Mahtani, Timothy McLaughlin",
+    "narrator": "Jason Vu",
+    "runtimeMinutes": 691,
+    "price": 19.77,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 3,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/5172pKLD6EL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0BYB5SJZT",
+    "categories": [
+      "Biographies & Memoirs",
+      "Politics & Activism",
+      "Politicians"
+    ],
+    "releaseDate": "2023-11-07",
+    "publisher": "Grand Central Publishing",
+    "description": "\"Among the Braves\" by Shibani Mahtani, Timothy McLaughlin is a 11.5-hour Biographies & Memoirs listen. rated 5.0/5 with 3 listener reviews. priced at $19.77 — above a single credit ($1.72/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.9/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.5,
+    "valueScore": 2.91,
+    "costPerHour": 1.72,
+    "creditWorth": 1.32,
+    "adjustedValueScore": 4.03
   },
   {
     "asin": "B00NUA927Y",
@@ -181203,6 +181903,32 @@
     "adjustedValueScore": 1.96
   },
   {
+    "asin": "B0HRJCDQ4G",
+    "title": "The Good, the Bad and the Leveled",
+    "author": "Ross Buzzell, Jonathan Yanez",
+    "narrator": "Jonathan Sleep",
+    "runtimeMinutes": 675,
+    "price": 19.9,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51j97rdtkhL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HRJCDQ4G",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseDate": "2026-12-08",
+    "publisher": "Tantor Media",
+    "description": "\"The Good, the Bad and the Leveled\" by Ross Buzzell, Jonathan Yanez is a 11.3-hour Science Fiction & Fantasy listen. rated 5.0/5 with 1 listener reviews. priced at $19.90 — above a single credit ($1.76/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 2.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.3,
+    "valueScore": 2.83,
+    "costPerHour": 1.77,
+    "creditWorth": 1.33,
+    "adjustedValueScore": 1.96
+  },
+  {
     "asin": "B01092KDCS",
     "title": "The Time of Contempt",
     "author": "Andrzej Sapkowski, David French - translator",
@@ -189411,6 +190137,32 @@
     "costPerHour": 1.62,
     "creditWorth": 1.16,
     "adjustedValueScore": 9.6
+  },
+  {
+    "asin": "166610762X",
+    "title": "Border and Rule",
+    "author": "Harsha Walia, Robin D. G. Kelley - foreword, Nick Estes - afterword",
+    "narrator": "Cindy Kay",
+    "runtimeMinutes": 619,
+    "price": 16.79,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 9,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51C2O9bvdPL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/166610762X",
+    "categories": [
+      "Politics & Social Sciences",
+      "Politics & Government",
+      "Ideologies & Doctrines"
+    ],
+    "releaseDate": "2021-03-16",
+    "publisher": "Tantor Media",
+    "description": "\"Border and Rule\" by Harsha Walia, Robin D. G. Kelley - foreword, Nick Estes - afterword is a 10.3-hour Politics & Social Sciences listen. rated 4.5/5 with 9 listener reviews. priced at $16.79 — above a single credit ($1.63/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 10.3,
+    "valueScore": 2.77,
+    "costPerHour": 1.63,
+    "creditWorth": 1.12,
+    "adjustedValueScore": 6.38
   },
   {
     "asin": "B003D8S2ME",
@@ -199706,6 +200458,32 @@
     "valueScore": 2.7,
     "costPerHour": 1.48,
     "creditWorth": 1.3,
+    "adjustedValueScore": 2.97
+  },
+  {
+    "asin": "B0HJ6LL1BR",
+    "title": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs, Vol. 11",
+    "author": "Yomu Mishima",
+    "narrator": "Yung-I Chang",
+    "runtimeMinutes": 468,
+    "price": 14.45,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51YRA6Vot4L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HJ6LL1BR",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseDate": "2026-09-08",
+    "publisher": "Seven Seas Entertainment, Seven Seas Siren",
+    "description": "\"Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs, Vol. 11\" by Yomu Mishima is a 7.8-hour Science Fiction & Fantasy listen. rated 5.0/5 with 2 listener reviews. priced at $14.45 ($1.85/hour) — cheaper than spending a credit. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 2.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.8,
+    "valueScore": 2.7,
+    "costPerHour": 1.85,
+    "creditWorth": 0.97,
     "adjustedValueScore": 2.97
   },
   {
@@ -217430,6 +218208,32 @@
     "adjustedValueScore": 1.79
   },
   {
+    "asin": "B06WVR33FQ",
+    "title": "Everything Under the Heavens",
+    "author": "Howard W. French",
+    "narrator": "Nicholas Hormann",
+    "runtimeMinutes": 716,
+    "price": 20.83,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 8,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51BhgK9ueDL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B06WVR33FQ",
+    "categories": [
+      "History",
+      "Americas",
+      "United States"
+    ],
+    "releaseDate": "2017-03-14",
+    "publisher": "Random House Audio",
+    "description": "\"Everything Under the Heavens\" by Howard W. French is a 11.9-hour History listen. rated 4.5/5 with 8 listener reviews. priced at $20.83 — above a single credit ($1.75/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.6/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.9,
+    "valueScore": 2.58,
+    "costPerHour": 1.75,
+    "creditWorth": 1.39,
+    "adjustedValueScore": 5.67
+  },
+  {
     "asin": "1984844458",
     "title": "Exhalation",
     "author": "Ted Chiang",
@@ -223274,6 +224078,32 @@
     "valueScore": 2.54,
     "costPerHour": 1.77,
     "creditWorth": 1.24,
+    "adjustedValueScore": 3.52
+  },
+  {
+    "asin": "B0GZJM95ZN",
+    "title": "Countdown Battle of the Bulge",
+    "author": "Chris Wallace, Mitch Weiss",
+    "narrator": "Dylan Baker, Chris Wallace",
+    "runtimeMinutes": 761,
+    "price": 17.48,
+    "currency": "USD",
+    "starRating": 3.5,
+    "reviewCount": 3,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51NbJIq1pVL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0GZJM95ZN",
+    "categories": [
+      "History",
+      "Americas",
+      "United States"
+    ],
+    "releaseDate": "2026-12-01",
+    "publisher": "Penguin Audio",
+    "description": "\"Countdown Battle of the Bulge\" by Chris Wallace, Mitch Weiss is a 12.7-hour History listen. rated 3.5/5 with 3 listener reviews. priced at $17.48 — above a single credit ($1.38/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 12.7,
+    "valueScore": 2.54,
+    "costPerHour": 1.38,
+    "creditWorth": 1.17,
     "adjustedValueScore": 3.52
   },
   {
@@ -237184,6 +238014,32 @@
     "adjustedValueScore": 2.7
   },
   {
+    "asin": "B0FBN662MZ",
+    "title": "Riga Rising",
+    "author": "Luke Richardson",
+    "narrator": "Elliot Fitzpatrick",
+    "runtimeMinutes": 480,
+    "price": 14.63,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51OiBYsaQfL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0FBN662MZ",
+    "categories": [
+      "Literature & Fiction",
+      "Action & Adventure",
+      "Mystery, Thriller & Suspense"
+    ],
+    "releaseDate": "2025-07-29",
+    "publisher": "Tantor Media",
+    "description": "\"Riga Rising\" by Luke Richardson is a 8.0-hour Literature & Fiction listen. rated 4.5/5 with 1 listener reviews. priced at $14.63 ($1.83/hour) — cheaper than spending a credit. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 2.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 8,
+    "valueScore": 2.46,
+    "costPerHour": 1.83,
+    "creditWorth": 0.98,
+    "adjustedValueScore": 1.71
+  },
+  {
     "title": "Jack and Jill: A Village Story",
     "author": "Louisa May Alcott",
     "narrator": "Becket Royce",
@@ -245653,6 +246509,32 @@
     "adjustedValueScore": 7.1
   },
   {
+    "asin": "B0HMZW737P",
+    "title": "Invisible Women",
+    "author": "Caroline Criado Perez",
+    "narrator": "Caroline Criado Perez",
+    "runtimeMinutes": 564,
+    "price": 19.5,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 5,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/417WqD9sNgL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HMZW737P",
+    "categories": [
+      "Politics & Social Sciences",
+      "Politics & Government",
+      "Public Policy"
+    ],
+    "releaseDate": "2026-11-17",
+    "publisher": "Random House Audio",
+    "description": "\"Invisible Women\" by Caroline Criado Perez is a 9.4-hour Politics & Social Sciences listen. rated 5.0/5 with 5 listener reviews. priced at $19.50 — above a single credit ($2.07/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 9.4,
+    "valueScore": 2.41,
+    "costPerHour": 2.07,
+    "creditWorth": 1.3,
+    "adjustedValueScore": 4.32
+  },
+  {
     "asin": "B07LGF8TCJ",
     "title": "Digital Minimalism",
     "author": "Cal Newport",
@@ -248690,6 +249572,32 @@
     "valueScore": 2.39,
     "costPerHour": 2.09,
     "creditWorth": 1.49,
+    "adjustedValueScore": 1.66
+  },
+  {
+    "asin": "B0HSPJCBST",
+    "title": "When The World Was Broken: A Haunting and True Holocaust Novel",
+    "author": "Ruth E. Stitt",
+    "narrator": "Ruth E. Stitt",
+    "runtimeMinutes": 549,
+    "price": 19.17,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51ZSXcg8d+L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HSPJCBST",
+    "categories": [
+      "Literature & Fiction",
+      "Genre Fiction",
+      "Biographical Fiction"
+    ],
+    "releaseDate": "2026-11-23",
+    "publisher": "Ruth E. Stitt-Scripture Comes to Life Publishing",
+    "description": "\"When The World Was Broken: A Haunting and True Holocaust Novel\" by Ruth E. Stitt is a 9.2-hour Literature & Fiction listen. rated 5.0/5 with 1 listener reviews. priced at $19.17 — above a single credit ($2.08/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 2.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 9.2,
+    "valueScore": 2.39,
+    "costPerHour": 2.1,
+    "creditWorth": 1.28,
     "adjustedValueScore": 1.66
   },
   {
@@ -268144,6 +269052,32 @@
     "costPerHour": 1.97,
     "creditWorth": 1,
     "adjustedValueScore": 7.34
+  },
+  {
+    "asin": "B0043G8OU0",
+    "title": "The Coming Economic Armageddon",
+    "author": "Dr. David Jeremiah",
+    "narrator": "Bob Walter",
+    "runtimeMinutes": 652,
+    "price": 21.46,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 14,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51p8AT10SoL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0043G8OU0",
+    "categories": [
+      "Money & Finance",
+      "Economics",
+      "Economic Conditions"
+    ],
+    "releaseDate": "2010-10-01",
+    "publisher": "Faith Words",
+    "description": "\"The Coming Economic Armageddon\" by Dr. David Jeremiah is a 10.9-hour Money & Finance listen. rated 4.5/5 with 14 listener reviews. priced at $21.46 — above a single credit ($1.97/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 2.3/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 10.9,
+    "valueScore": 2.28,
+    "costPerHour": 1.97,
+    "creditWorth": 1.44,
+    "adjustedValueScore": 6.17
   },
   {
     "asin": "B09YYQR5LT",
@@ -290040,6 +290974,32 @@
     "adjustedValueScore": 5.18
   },
   {
+    "asin": "B0HNZKK5C2",
+    "title": "When a Clueless First-Person Shooter Player Falls into Another World (Light Novel) Vol. 3",
+    "author": "Jiraigen, UGUME",
+    "narrator": "Mark Sanderlin",
+    "runtimeMinutes": 487,
+    "price": 18.77,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51JYPVxzYHL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HNZKK5C2",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseDate": "2026-12-31",
+    "publisher": "Seven Seas Entertainment,Seven Seas Siren",
+    "description": "\"When a Clueless First-Person Shooter Player Falls into Another World (Light Novel) Vol. 3\" by Jiraigen, UGUME is a 8.1-hour Science Fiction & Fantasy listen. rated 5.0/5 with 2 listener reviews. priced at $18.77 — above a single credit ($2.32/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 2.2/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 8.1,
+    "valueScore": 2.16,
+    "costPerHour": 2.31,
+    "creditWorth": 1.26,
+    "adjustedValueScore": 2.37
+  },
+  {
     "asin": "B0F3432DNS",
     "title": "The Catcher in the Rye",
     "author": "J.D. Salinger",
@@ -291980,6 +292940,32 @@
     "costPerHour": 2.09,
     "creditWorth": 1.24,
     "adjustedValueScore": 5.96
+  },
+  {
+    "asin": "B0D98VX543",
+    "title": "Technocracy Rising",
+    "author": "Patrick Wood",
+    "narrator": "Gregory Allen Siders",
+    "runtimeMinutes": 666,
+    "price": 23.24,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51x99g-MaBL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0D98VX543",
+    "categories": [
+      "Politics & Social Sciences",
+      "Politics & Government",
+      "International Relations"
+    ],
+    "releaseDate": "2024-07-11",
+    "publisher": "Coherent Publishing, LLC",
+    "description": "\"Technocracy Rising\" by Patrick Wood is a 11.1-hour Politics & Social Sciences listen. rated 4.5/5 with 1 listener reviews. priced at $23.24 — above a single credit ($2.09/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.1/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 11.1,
+    "valueScore": 2.15,
+    "costPerHour": 2.09,
+    "creditWorth": 1.55,
+    "adjustedValueScore": 1.49
   },
   {
     "title": "The Power of Now",
@@ -302022,6 +303008,32 @@
     "adjustedValueScore": 5.22
   },
   {
+    "asin": "B0FMFYV6Z7",
+    "title": "The Collapse of Global Liberalism",
+    "author": "Philip Pilkington",
+    "narrator": "George Wesley Holland",
+    "runtimeMinutes": 505,
+    "price": 18.01,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41xwnh2OgUL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0FMFYV6Z7",
+    "categories": [
+      "Politics & Social Sciences",
+      "Politics & Government",
+      "Ideologies & Doctrines"
+    ],
+    "releaseDate": "2025-11-04",
+    "publisher": "Tantor Media",
+    "description": "\"The Collapse of Global Liberalism\" by Philip Pilkington is a 8.4-hour Politics & Social Sciences listen. rated 4.5/5 with 2 listener reviews. priced at $18.01 — above a single credit ($2.14/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.1/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 8.4,
+    "valueScore": 2.1,
+    "costPerHour": 2.14,
+    "creditWorth": 1.2,
+    "adjustedValueScore": 2.31
+  },
+  {
     "asin": "B01KBM825G",
     "title": "The Undoing Project",
     "author": "Michael Lewis",
@@ -310006,6 +311018,32 @@
     "costPerHour": 2.18,
     "creditWorth": 1.48,
     "adjustedValueScore": 11.27
+  },
+  {
+    "asin": "B0HPXXC1GM",
+    "title": "After the World Fell Silent",
+    "author": "Shane Horton",
+    "narrator": "AI Voice Readwell Cross",
+    "runtimeMinutes": 496,
+    "price": 20.06,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 3,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51gNUATQ6AL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HPXXC1GM",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Science Fiction",
+      "Post-Apocalyptic"
+    ],
+    "releaseDate": "2026-10-31",
+    "publisher": "Spines",
+    "description": "\"After the World Fell Silent\" by Shane Horton is a 8.3-hour Science Fiction & Fantasy listen. rated 5.0/5 with 3 listener reviews. priced at $20.06 — above a single credit ($2.42/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 2.1/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 8.3,
+    "valueScore": 2.06,
+    "costPerHour": 2.43,
+    "creditWorth": 1.34,
+    "adjustedValueScore": 2.86
   },
   {
     "asin": "B002UZKX5K",
@@ -322564,6 +323602,32 @@
     "adjustedValueScore": 5.1
   },
   {
+    "asin": "1684570719",
+    "title": "Space 2.0",
+    "author": "Rod Pyle, Buzz Aldrin - foreword",
+    "narrator": "Jack de Golia",
+    "runtimeMinutes": 527,
+    "price": 19.83,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 7,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51J42CCSZiL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/1684570719",
+    "categories": [
+      "Science & Engineering",
+      "Science",
+      "Astronomy & Space Science"
+    ],
+    "releaseDate": "2019-02-26",
+    "publisher": "HighBridge Company",
+    "description": "\"Space 2.0\" by Rod Pyle, Buzz Aldrin - foreword is a 8.8-hour Science & Engineering listen. rated 4.5/5 with 7 listener reviews. priced at $19.83 — above a single credit ($2.25/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.0/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 8.8,
+    "valueScore": 1.99,
+    "costPerHour": 2.26,
+    "creditWorth": 1.33,
+    "adjustedValueScore": 4.14
+  },
+  {
     "asin": "197869167X",
     "title": "Rich Dad Poor Dad",
     "author": "Robert T. Kiyosaki",
@@ -326786,6 +327850,32 @@
     "costPerHour": 2.28,
     "creditWorth": 1.02,
     "adjustedValueScore": 2.73
+  },
+  {
+    "asin": "B004167DO0",
+    "title": "Inside the Nazi War Machine",
+    "author": "Bevin Alexander",
+    "narrator": "Ray Porter",
+    "runtimeMinutes": 452,
+    "price": 17.21,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 8,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51cuRGnMOtL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B004167DO0",
+    "categories": [
+      "History",
+      "Europe",
+      "Germany"
+    ],
+    "releaseDate": "2010-09-07",
+    "publisher": "Oasis Audio",
+    "description": "\"Inside the Nazi War Machine\" by Bevin Alexander is a 7.5-hour History listen. rated 4.5/5 with 8 listener reviews. priced at $17.21 — above a single credit ($2.29/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 2.0/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.5,
+    "valueScore": 1.97,
+    "costPerHour": 2.28,
+    "creditWorth": 1.15,
+    "adjustedValueScore": 4.33
   },
   {
     "asin": "0593209494",
@@ -333771,6 +334861,32 @@
     "costPerHour": 2.58,
     "creditWorth": 1.31,
     "adjustedValueScore": 1.34
+  },
+  {
+    "asin": "B0HKTPLLK6",
+    "title": "The Carb Crisis",
+    "author": "Benjamin Bikman PhD",
+    "narrator": "Benjamin Bikman PhD",
+    "runtimeMinutes": 448,
+    "price": 17.38,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 6,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41pcCZBU+tL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HKTPLLK6",
+    "categories": [
+      "Health & Wellness",
+      "Fitness, Diet & Nutrition",
+      "Diets, Nutrition & Healthy Eating"
+    ],
+    "releaseDate": "2026-12-15",
+    "publisher": "Blackstone Publishing",
+    "description": "\"The Carb Crisis\" by Benjamin Bikman PhD is a 7.5-hour Health & Wellness listen. rated 4.5/5 with 6 listener reviews. priced at $17.38 — above a single credit ($2.32/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 1.9/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.5,
+    "valueScore": 1.93,
+    "costPerHour": 2.33,
+    "creditWorth": 1.16,
+    "adjustedValueScore": 3.76
   },
   {
     "asin": "B0783R9DPV",
@@ -341413,6 +342529,32 @@
     "adjustedValueScore": 4.53
   },
   {
+    "asin": "B00NWQAQ5I",
+    "title": "The Dark Art",
+    "author": "Edward Follis, Douglas Century",
+    "narrator": "Ray Porter",
+    "runtimeMinutes": 447,
+    "price": 17.74,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 37,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51sVfCiGK8L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B00NWQAQ5I",
+    "categories": [
+      "Biographies & Memoirs",
+      "True Crime",
+      "Organized Crime"
+    ],
+    "releaseDate": "2014-10-07",
+    "publisher": "Blackstone Audio, Inc.",
+    "description": "\"The Dark Art\" by Edward Follis, Douglas Century is a 7.5-hour Biographies & Memoirs listen. rated 4.5/5 with 37 listener reviews. priced at $17.74 — above a single credit ($2.37/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.9/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.5,
+    "valueScore": 1.89,
+    "costPerHour": 2.38,
+    "creditWorth": 1.19,
+    "adjustedValueScore": 6.88
+  },
+  {
     "asin": "1797111566",
     "title": "In a Holidaze",
     "author": "Christina Lauren",
@@ -347509,6 +348651,32 @@
     "costPerHour": 2.42,
     "creditWorth": 1.45,
     "adjustedValueScore": 5.75
+  },
+  {
+    "asin": "B0GGM2CL62",
+    "title": "Foreign",
+    "author": "Sonora Jha",
+    "narrator": "Deepti Gupta, Vikas Adam",
+    "runtimeMinutes": 655,
+    "price": 17.65,
+    "currency": "USD",
+    "starRating": 3,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/418XnlAuGPL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0GGM2CL62",
+    "categories": [
+      "Literature & Fiction",
+      "Genre Fiction",
+      "Literary Fiction"
+    ],
+    "releaseDate": "2026-10-13",
+    "publisher": "HarperVia",
+    "description": "\"Foreign\" by Sonora Jha is a 10.9-hour Literature & Fiction listen. rated 3.0/5 with 1 listener reviews. priced at $17.65 — above a single credit ($1.62/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 1.9/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 10.9,
+    "valueScore": 1.86,
+    "costPerHour": 1.62,
+    "creditWorth": 1.18,
+    "adjustedValueScore": 1.29
   },
   {
     "asin": "B007T7U0RK",
@@ -363770,6 +364938,58 @@
     "adjustedValueScore": 2.85
   },
   {
+    "asin": "B0HX12SJN5",
+    "title": "His Pregnant Wife Fought for Their Baby While He Told the World She Was Drunk",
+    "author": "Solene Dallas",
+    "narrator": "Virtual Voice",
+    "runtimeMinutes": 549,
+    "price": 20.66,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/516hbjyWNIL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HX12SJN5",
+    "categories": [
+      "Relationships, Parenting & Personal Development",
+      "Relationships",
+      "Conflict Resolution"
+    ],
+    "releaseDate": "2026-12-20",
+    "publisher": "Independently Published",
+    "description": "\"His Pregnant Wife Fought for Their Baby While He Told the World She Was Drunk\" by Solene Dallas is a 9.2-hour Relationships, Parenting & Personal Development listen. rated 4.0/5 with 1 listener reviews. priced at $20.66 — above a single credit ($2.25/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 1.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 9.2,
+    "valueScore": 1.77,
+    "costPerHour": 2.26,
+    "creditWorth": 1.38,
+    "adjustedValueScore": 1.23
+  },
+  {
+    "asin": "B002VACTX8",
+    "title": "Having a Mary Heart in a Martha World",
+    "author": "Joanna Weaver",
+    "narrator": "Jill Gajkowski",
+    "runtimeMinutes": 421,
+    "price": 17.81,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 57,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51nbTFX8N0L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B002VACTX8",
+    "categories": [
+      "Religion & Spirituality",
+      "Christianity",
+      "Christian Living"
+    ],
+    "releaseDate": "2006-03-13",
+    "publisher": "Oasis Audio",
+    "description": "\"Having a Mary Heart in a Martha World\" by Joanna Weaver is a 7.0-hour Religion & Spirituality listen. rated 4.5/5 with 57 listener reviews. priced at $17.81 — above a single credit ($2.54/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 1.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7,
+    "valueScore": 1.77,
+    "costPerHour": 2.54,
+    "creditWorth": 1.19,
+    "adjustedValueScore": 7.19
+  },
+  {
     "asin": "B00FQRCM9O",
     "title": "Frankenstein",
     "author": "Mary Shelley",
@@ -375747,6 +376967,58 @@
     "costPerHour": 2.33,
     "creditWorth": 1.1,
     "adjustedValueScore": 3.56
+  },
+  {
+    "asin": "B0HMW1FX37",
+    "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs (Light Novel) Vol. 12",
+    "author": "Yomu Mishima",
+    "narrator": "Yung-I Chang",
+    "runtimeMinutes": 486,
+    "price": 23.7,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51KT+s-pZQL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HMW1FX37",
+    "categories": [
+      "Science Fiction & Fantasy",
+      "Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseDate": "2026-12-10",
+    "publisher": "Seven Seas Entertainment,Seven Seas Siren",
+    "description": "\"Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs (Light Novel) Vol. 12\" by Yomu Mishima is a 8.1-hour Science Fiction & Fantasy listen. rated 5.0/5 with 2 listener reviews. priced at $23.70 — above a single credit ($2.93/hour), so a credit saves you money. A natural fit for sci-fi and fantasy fans who want maximum immersion per credit. Our Value Score of 1.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 8.1,
+    "valueScore": 1.71,
+    "costPerHour": 2.93,
+    "creditWorth": 1.59,
+    "adjustedValueScore": 1.88
+  },
+  {
+    "asin": "B071WMKCN5",
+    "title": "The Land of Stories: Worlds Collide",
+    "author": "Chris Colfer",
+    "narrator": "Chris Colfer",
+    "runtimeMinutes": 466,
+    "price": 22.72,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 167,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/515-GigZb5L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B071WMKCN5",
+    "categories": [
+      "Children's Audiobooks",
+      "Fairy Tales, Folk Tales & Myths",
+      "Growing Up & Facts of Life"
+    ],
+    "releaseDate": "2017-07-11",
+    "publisher": "Little, Brown Young Readers",
+    "description": "\"The Land of Stories: Worlds Collide\" by Chris Colfer is a 7.8-hour Children's Audiobooks listen. rated 5.0/5 with 167 listener reviews. priced at $22.72 — above a single credit ($2.91/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 1.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.8,
+    "valueScore": 1.71,
+    "costPerHour": 2.93,
+    "creditWorth": 1.52,
+    "adjustedValueScore": 8.76
   },
   {
     "title": "Unf#ck Your Sleep! Rework Your Life While You Sleep",
@@ -388737,6 +390009,32 @@
     "adjustedValueScore": 3.6
   },
   {
+    "asin": "B00INCCYTM",
+    "title": "The Soil Will Save Us",
+    "author": "Kristin Ohlson",
+    "narrator": "Dina Pearlman",
+    "runtimeMinutes": 455,
+    "price": 20.8,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 66,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51bJahNFcOL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B00INCCYTM",
+    "categories": [
+      "Science & Engineering",
+      "Science",
+      "Agricultural & Food Sciences"
+    ],
+    "releaseDate": "2014-03-18",
+    "publisher": "Audible Studios",
+    "description": "\"The Soil Will Save Us\" by Kristin Ohlson is a 7.6-hour Science & Engineering listen. rated 4.5/5 with 66 listener reviews. priced at $20.80 — above a single credit ($2.74/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.6/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.6,
+    "valueScore": 1.64,
+    "costPerHour": 2.74,
+    "creditWorth": 1.39,
+    "adjustedValueScore": 6.9
+  },
+  {
     "asin": "1524779261",
     "title": "Atomic Habits",
     "author": "James Clear",
@@ -394514,6 +395812,32 @@
     "costPerHour": 2.79,
     "creditWorth": 1.18,
     "adjustedValueScore": 6.06
+  },
+  {
+    "asin": "0310357152",
+    "title": "Male vs. Man",
+    "author": "Dondré T. Whitfield",
+    "narrator": "Dondré Whitfield",
+    "runtimeMinutes": 343,
+    "price": 17.78,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 108,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41JE-2seLLL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/0310357152",
+    "categories": [
+      "Politics & Social Sciences",
+      "Social Sciences",
+      "Gender Studies"
+    ],
+    "releaseDate": "2020-04-07",
+    "publisher": "Zondervan",
+    "description": "\"Male vs. Man\" by Dondré T. Whitfield is a 5.7-hour Politics & Social Sciences listen. rated 5.0/5 with 108 listener reviews. priced at $17.78 — above a single credit ($3.12/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.6/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 5.7,
+    "valueScore": 1.61,
+    "costPerHour": 3.11,
+    "creditWorth": 1.19,
+    "adjustedValueScore": 7.55
   },
   {
     "asin": "B0045KX2HY",
@@ -401910,6 +403234,32 @@
     "valueScore": 1.57,
     "costPerHour": 3.17,
     "creditWorth": 1.38,
+    "adjustedValueScore": 1.09
+  },
+  {
+    "asin": "B0D9CBHFXN",
+    "title": "Iron Cross – Never Surrender! Book 2",
+    "author": "Tom Zola, EK-2 Publishing",
+    "narrator": "Virtual Voice",
+    "runtimeMinutes": 460,
+    "price": 19.58,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51kSTNgt06L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0D9CBHFXN",
+    "categories": [
+      "Literature & Fiction",
+      "Action & Adventure",
+      "Historical Fiction"
+    ],
+    "releaseDate": "2025-03-31",
+    "publisher": "EK-2 Publishing",
+    "description": "\"Iron Cross – Never Surrender! Book 2\" by Tom Zola, EK-2 Publishing is a 7.7-hour Literature & Fiction listen. rated 4.0/5 with 1 listener reviews. priced at $19.58 — above a single credit ($2.54/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 1.6/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.7,
+    "valueScore": 1.57,
+    "costPerHour": 2.55,
+    "creditWorth": 1.31,
     "adjustedValueScore": 1.09
   },
   {
@@ -415268,6 +416618,32 @@
     "adjustedValueScore": 1.03
   },
   {
+    "asin": "B002UUMM72",
+    "title": "Hegemony or Survival",
+    "author": "Noam Chomsky",
+    "narrator": "Brian Jones",
+    "runtimeMinutes": 473,
+    "price": 21.17,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 56,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51O55okqlgL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B002UUMM72",
+    "categories": [
+      "History",
+      "Americas",
+      "United States"
+    ],
+    "releaseDate": "2003-11-21",
+    "publisher": "Macmillan Audio",
+    "description": "\"Hegemony or Survival\" by Noam Chomsky is a 7.9-hour History listen. rated 4.0/5 with 56 listener reviews. priced at $21.17 — above a single credit ($2.68/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.9,
+    "valueScore": 1.49,
+    "costPerHour": 2.69,
+    "creditWorth": 1.42,
+    "adjustedValueScore": 6.02
+  },
+  {
     "title": "Pretty Dead Girl",
     "author": "Natalie Tielcke",
     "narrator": "Moses Alexander, Yasmin Al-Khudhairi, Cecilia Appiah, Ariyon Bakare, Emily Beecham, Corinna Brown, Jake Kenny-Byrne, Ronan Raftery, Lesley Sharp",
@@ -419112,6 +420488,58 @@
     "costPerHour": 2.72,
     "creditWorth": 1.1,
     "adjustedValueScore": 1.02
+  },
+  {
+    "asin": "B0HQ4KDF7S",
+    "title": "Imperium Germanicum – Alternative History of World War II - Book 6",
+    "author": "Hermann Weinhauer, EK-2 Publishing",
+    "narrator": "Virtual Voice",
+    "runtimeMinutes": 376,
+    "price": 19.14,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51YjyEMKrNL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HQ4KDF7S",
+    "categories": [
+      "History",
+      "Military",
+      "Wars & Conflicts"
+    ],
+    "releaseDate": "2026-11-02",
+    "publisher": "EK-2 Publishing",
+    "description": "\"Imperium Germanicum – Alternative History of World War II - Book 6\" by Hermann Weinhauer, EK-2 Publishing is a 6.3-hour History listen. rated 4.5/5 with 2 listener reviews. priced at $19.14 — above a single credit ($3.04/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 6.3,
+    "valueScore": 1.47,
+    "costPerHour": 3.05,
+    "creditWorth": 1.28,
+    "adjustedValueScore": 1.61
+  },
+  {
+    "asin": "B0GCNWVNXS",
+    "title": "Pyramids of the World",
+    "author": "Karen Bellinger, The Great Courses",
+    "narrator": "Karen Bellinger",
+    "runtimeMinutes": 362,
+    "price": 16.4,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 6,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51ruV3gTpML._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0GCNWVNXS",
+    "categories": [
+      "History",
+      "Ancient",
+      "World"
+    ],
+    "releaseDate": "2025-12-26",
+    "publisher": "The Great Courses",
+    "description": "\"Pyramids of the World\" by Karen Bellinger, The Great Courses is a 6.0-hour History listen. rated 4.0/5 with 6 listener reviews. priced at $16.40 — above a single credit ($2.73/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 6,
+    "valueScore": 1.47,
+    "costPerHour": 2.72,
+    "creditWorth": 1.1,
+    "adjustedValueScore": 2.86
   },
   {
     "asin": "B0191YTGI2",
@@ -428336,6 +429764,32 @@
     "adjustedValueScore": 0.98
   },
   {
+    "asin": "B0DYG77NKN",
+    "title": "The Meaning of Jungkook",
+    "author": "Monica Kim",
+    "narrator": "Nancy Wu",
+    "runtimeMinutes": 434,
+    "price": 22.92,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 7,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41BhekFl+2L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DYG77NKN",
+    "categories": [
+      "Arts & Entertainment",
+      "Music",
+      "Biographies & Memoirs"
+    ],
+    "releaseDate": "2025-06-10",
+    "publisher": "Simon & Schuster Audio",
+    "description": "\"The Meaning of Jungkook\" by Monica Kim is a 7.2-hour Arts & Entertainment listen. rated 4.5/5 with 7 listener reviews. priced at $22.92 — above a single credit ($3.18/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 1.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.2,
+    "valueScore": 1.42,
+    "costPerHour": 3.17,
+    "creditWorth": 1.53,
+    "adjustedValueScore": 2.95
+  },
+  {
     "asin": "166612902X",
     "title": "The Shogun's Last Samurai Corps",
     "author": "Romulus Hillsborough",
@@ -433371,6 +434825,32 @@
     "adjustedValueScore": 0.96
   },
   {
+    "asin": "B08PPKDTH3",
+    "title": "Master Your Thinking",
+    "author": "Thibaut Meurisse",
+    "narrator": "Joshua Alexander",
+    "runtimeMinutes": 236,
+    "price": 14.15,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 8,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/414zgTQiUrL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B08PPKDTH3",
+    "categories": [
+      "Business & Careers",
+      "Career Success",
+      "Relationships, Parenting & Personal Development"
+    ],
+    "releaseDate": "2020-12-05",
+    "publisher": "Thibaut Meurisse",
+    "description": "\"Master Your Thinking\" by Thibaut Meurisse is a 3.9-hour Business & Careers listen. rated 5.0/5 with 8 listener reviews. priced at $14.15 ($3.63/hour) — cheaper than spending a credit. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 3.9,
+    "valueScore": 1.39,
+    "costPerHour": 3.6,
+    "creditWorth": 0.95,
+    "adjustedValueScore": 3.05
+  },
+  {
     "asin": "B072MLGY5S",
     "title": "Treasure Island",
     "author": "Robert Louis Stevenson, Marty Ross - adaptation",
@@ -434925,6 +436405,32 @@
     "valueScore": 1.38,
     "costPerHour": 3.26,
     "creditWorth": 1.48,
+    "adjustedValueScore": 0.96
+  },
+  {
+    "asin": "B0DKJW38WT",
+    "title": "We Are Bellingcat",
+    "author": "Eliot Higgins",
+    "narrator": "Eliot Higgins",
+    "runtimeMinutes": 434,
+    "price": 23.54,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/31x7rhK9URL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DKJW38WT",
+    "categories": [
+      "Biographies & Memoirs",
+      "True Crime",
+      "Espionage"
+    ],
+    "releaseDate": "2024-11-14",
+    "publisher": "Bloomsbury Publishing",
+    "description": "\"We Are Bellingcat\" by Eliot Higgins is a 7.2-hour Biographies & Memoirs listen. rated 4.5/5 with 1 listener reviews. priced at $23.54 — above a single credit ($3.27/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 7.2,
+    "valueScore": 1.38,
+    "costPerHour": 3.25,
+    "creditWorth": 1.57,
     "adjustedValueScore": 0.96
   },
   {
@@ -448450,6 +449956,32 @@
     "adjustedValueScore": 2.31
   },
   {
+    "asin": "B0HW4CJY69",
+    "title": "Articulation Training for Real-World Communication: Short Daily Drills for Clearer Speech in Meetings, Interviews, and Everyday Conversations",
+    "author": "Clayton Blackshear",
+    "narrator": "Carsten Clovelly",
+    "runtimeMinutes": 232,
+    "price": 15.02,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 8,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51jH60vj2vL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HW4CJY69",
+    "categories": [
+      "Business & Careers",
+      "Career Success",
+      "Motivation & Self-Improvement"
+    ],
+    "releaseDate": "2026-12-14",
+    "publisher": "Clayton Blackshear",
+    "description": "\"Articulation Training for Real-World Communication: Short Daily Drills for Clearer Speech in Meetings, Interviews, and Everyday Conversations\" by Clayton Blackshear is a 3.9-hour Business & Careers listen. rated 5.0/5 with 8 listener reviews. priced at $15.02 — above a single credit ($3.85/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 1.3/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 3.9,
+    "valueScore": 1.29,
+    "costPerHour": 3.88,
+    "creditWorth": 1,
+    "adjustedValueScore": 2.83
+  },
+  {
     "asin": "B00CYKDYBQ",
     "title": "The Power of Vulnerability",
     "author": "Brene Brown",
@@ -453220,6 +454752,32 @@
     "costPerHour": 3.57,
     "creditWorth": 1.46,
     "adjustedValueScore": 1.75
+  },
+  {
+    "asin": "B0HV5F591Y",
+    "title": "The Unhurried Mind: How to Step Off the Mental Treadmill, Quiet an Overstimulated Brain, and Reclaim Your Peace in a Loud World",
+    "author": "Lilia Mercer",
+    "narrator": "Sera Chance",
+    "runtimeMinutes": 273,
+    "price": 18.03,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 15,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41368AuTBGL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HV5F591Y",
+    "categories": [
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Mental Health"
+    ],
+    "releaseDate": "2026-12-07",
+    "publisher": "Lilia Mercer",
+    "description": "\"The Unhurried Mind: How to Step Off the Mental Treadmill, Quiet an Overstimulated Brain, and Reclaim Your Peace in a Loud World\" by Lilia Mercer is a 4.6-hour Health & Wellness listen. rated 5.0/5 with 15 listener reviews. priced at $18.03 — above a single credit ($3.92/hour), so a credit saves you money. A quick, focused listen — good for squeezing value from a spare credit. Our Value Score of 1.3/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 4.6,
+    "valueScore": 1.26,
+    "costPerHour": 3.96,
+    "creditWorth": 1.21,
+    "adjustedValueScore": 3.49
   },
   {
     "title": "Anxious Church, Anxious People",
@@ -467766,6 +469324,32 @@
     "valueScore": 1.16,
     "costPerHour": 4.31,
     "creditWorth": 1.51,
+    "adjustedValueScore": 0.8
+  },
+  {
+    "asin": "B0CCSMTYJ9",
+    "title": "Warlord and the Waif",
+    "author": "Chloe Parker",
+    "narrator": "Tony Desoto, Amber Hartt",
+    "runtimeMinutes": 374,
+    "price": 21.5,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51Q2AQFO-NL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0CCSMTYJ9",
+    "categories": [
+      "Erotica",
+      "Literature & Fiction",
+      "Science Fiction & Fantasy"
+    ],
+    "releaseDate": "2023-07-25",
+    "publisher": "Lantern Audio",
+    "description": "\"Warlord and the Waif\" by Chloe Parker is a 6.2-hour Erotica listen. rated 4.0/5 with 1 listener reviews. priced at $21.50 — above a single credit ($3.47/hour), so a credit saves you money. A dependable choice worth checking against your own listening taste. Our Value Score of 1.2/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 6.2,
+    "valueScore": 1.16,
+    "costPerHour": 3.45,
+    "creditWorth": 1.44,
     "adjustedValueScore": 0.8
   },
   {
@@ -507882,6 +509466,32 @@
     "adjustedValueScore": 1.37
   },
   {
+    "asin": "B0FNFBNWQ7",
+    "title": "The Streets & the Pulpit: Loving in My World Is Never Easy",
+    "author": "Tatiana Timmons",
+    "narrator": "Nicole Small, Winston James",
+    "runtimeMinutes": 226,
+    "price": 22.09,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 34,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41jR1Ql587L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0FNFBNWQ7",
+    "categories": [
+      "Literature & Fiction",
+      "Genre Fiction",
+      "Urban"
+    ],
+    "releaseDate": "2025-09-30",
+    "publisher": "Podium Audio",
+    "description": "\"The Streets & the Pulpit: Loving in My World Is Never Easy\" by Tatiana Timmons is a 3.8-hour Literature & Fiction listen. rated 5.0/5 with 34 listener reviews. priced at $22.09 — above a single credit ($5.81/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 0.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 3.8,
+    "valueScore": 0.85,
+    "costPerHour": 5.86,
+    "creditWorth": 1.48,
+    "adjustedValueScore": 3.02
+  },
+  {
     "asin": "B0DTV7KBL2",
     "title": "Contact",
     "author": "J.N. Chaney, Jasper T. Scott",
@@ -514604,6 +516214,32 @@
     "adjustedValueScore": 3.8
   },
   {
+    "asin": "B0GRWQWJ92",
+    "title": "The History of Australia",
+    "author": "History Nerds",
+    "narrator": "Geoffrey Boyes",
+    "runtimeMinutes": 209,
+    "price": 17.74,
+    "currency": "USD",
+    "starRating": 4,
+    "reviewCount": 12,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41OddmIXp0L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0GRWQWJ92",
+    "categories": [
+      "History",
+      "Americas",
+      "United States"
+    ],
+    "releaseDate": "2026-03-10",
+    "publisher": "AM Publishing",
+    "description": "\"The History of Australia\" by History Nerds is a 3.5-hour History listen. rated 4.0/5 with 12 listener reviews. priced at $17.74 — above a single credit ($5.07/hour), so a credit saves you money. A strong pick for nonfiction listeners who want substance for their credit. Our Value Score of 0.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 3.5,
+    "valueScore": 0.79,
+    "costPerHour": 5.09,
+    "creditWorth": 1.19,
+    "adjustedValueScore": 2.03
+  },
+  {
     "title": "Self Leadership and the One Minute Manager Revised Edition",
     "author": "Ken Blanchard, Susan Fowler, Laurence Hawkins",
     "narrator": "Dan Woren",
@@ -519106,6 +520742,32 @@
     "adjustedValueScore": 2.75
   },
   {
+    "asin": "B07CV165L5",
+    "title": "Rivals! Frenemies Who Changed the World",
+    "author": "Scott McCormick",
+    "narrator": "Prentice Onayemi, Samantha Turret, Khristine Hvam, Gabriel Vaughan, Josh Hurley",
+    "runtimeMinutes": 175,
+    "price": 17.5,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 1746,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/61h22-s3DQL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B07CV165L5",
+    "categories": [
+      "Children's Audiobooks",
+      "Biographies",
+      "History"
+    ],
+    "releaseDate": "2018-05-29",
+    "publisher": "Audible Originals",
+    "description": "\"Rivals! Frenemies Who Changed the World\" by Scott McCormick is a 2.9-hour Children's Audiobooks listen. rated 4.5/5 with 1,746 listener reviews. priced at $17.50 — above a single credit ($6.03/hour), so a credit saves you money. A quick, focused listen — good for squeezing value from a spare credit. Our Value Score of 0.8/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 2.9,
+    "valueScore": 0.75,
+    "costPerHour": 6,
+    "creditWorth": 1.17,
+    "adjustedValueScore": 5.6
+  },
+  {
     "asin": "B0B15L2LVB",
     "title": "Mutiny on the Bounty",
     "author": "Mr Punch",
@@ -521550,6 +523212,58 @@
     "costPerHour": 6.89,
     "creditWorth": 1.39,
     "adjustedValueScore": 0.51
+  },
+  {
+    "asin": "B0HTVQC6Z6",
+    "title": "An Ill Wind: Tales from the world of Adrian's Undead Diary Volume Five",
+    "author": "Chris Philbrook",
+    "narrator": "James Anderson Foster",
+    "runtimeMinutes": 127,
+    "price": 14.4,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51gNHhtOlxL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HTVQC6Z6",
+    "categories": [
+      "Literature & Fiction",
+      "Action & Adventure",
+      "Science Fiction & Fantasy"
+    ],
+    "releaseDate": "2026-12-04",
+    "publisher": "Chris Philbrook",
+    "description": "\"An Ill Wind: Tales from the world of Adrian's Undead Diary Volume Five\" by Chris Philbrook is a 2.1-hour Literature & Fiction listen. rated 5.0/5 with 2 listener reviews. priced at $14.40 ($6.86/hour) — cheaper than spending a credit. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 0.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 2.1,
+    "valueScore": 0.73,
+    "costPerHour": 6.8,
+    "creditWorth": 0.96,
+    "adjustedValueScore": 0.8
+  },
+  {
+    "asin": "B002V19Y26",
+    "title": "Spectacular Sins",
+    "author": "John Piper",
+    "narrator": "Arthur Morey",
+    "runtimeMinutes": 207,
+    "price": 21.2,
+    "currency": "USD",
+    "starRating": 4.5,
+    "reviewCount": 2,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/61RGI4ataML._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B002V19Y26",
+    "categories": [
+      "Religion & Spirituality",
+      "Christianity",
+      "Ministry & Evangelism"
+    ],
+    "releaseDate": "2009-07-29",
+    "publisher": "Christian Audio",
+    "description": "\"Spectacular Sins\" by John Piper is a 3.5-hour Religion & Spirituality listen. rated 4.5/5 with 2 listener reviews. priced at $21.20 — above a single credit ($6.06/hour), so a credit saves you money. A quick, focused listen — good for squeezing value from a spare credit. Our Value Score of 0.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 3.5,
+    "valueScore": 0.73,
+    "costPerHour": 6.14,
+    "creditWorth": 1.42,
+    "adjustedValueScore": 0.8
   },
   {
     "asin": "B09T3ZS8K5",
@@ -526121,6 +527835,32 @@
     "costPerHour": 7.24,
     "creditWorth": 1.07,
     "adjustedValueScore": 0.48
+  },
+  {
+    "asin": "B0FD4S2D9K",
+    "title": "7 Rules for a Calm Mind in a Chaotic World",
+    "author": "Abhijeet Mukherjee",
+    "narrator": "Wayne LeGette",
+    "runtimeMinutes": 231,
+    "price": 19.54,
+    "currency": "USD",
+    "starRating": 3.5,
+    "reviewCount": 3,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41wz4C+gzWL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0FD4S2D9K",
+    "categories": [
+      "Relationships, Parenting & Personal Development",
+      "Personal Development",
+      "Emotions"
+    ],
+    "releaseDate": "2025-06-16",
+    "publisher": "Guiding Pages",
+    "description": "\"7 Rules for a Calm Mind in a Chaotic World\" by Abhijeet Mukherjee is a 3.9-hour Relationships, Parenting & Personal Development listen. rated 3.5/5 with 3 listener reviews. priced at $19.54 — above a single credit ($5.01/hour), so a credit saves you money. A quick, focused listen — good for squeezing value from a spare credit. Our Value Score of 0.7/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 3.9,
+    "valueScore": 0.69,
+    "costPerHour": 5.08,
+    "creditWorth": 1.31,
+    "adjustedValueScore": 0.96
   },
   {
     "asin": "B0FXGDK38X",
@@ -552405,6 +554145,30 @@
     "adjustedValueScore": 0.62
   },
   {
+    "asin": "B0HTHDCJNX",
+    "title": "The Ultimate Financial Advisor Playbook: Master the 7-Step Planning Framework, Build Smarter Portfolios, Protect Your Money, Plan Retirement, and Learn from 5 Practical Real-World Cases",
+    "author": "Independent Finance Education",
+    "narrator": "Stephen Detlefs",
+    "runtimeMinutes": 107,
+    "price": 19.66,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 10,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51xFlM9Qm-L._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HTHDCJNX",
+    "categories": [
+      "Money & Finance"
+    ],
+    "releaseDate": "2026-12-01",
+    "publisher": "Independent Finance Education",
+    "description": "\"The Ultimate Financial Advisor Playbook: Master the 7-Step Planning Framework, Build Smarter Portfolios, Protect Your Money, Plan Retirement, and Learn from 5 Practical Real-World Cases\" by Independent Finance Education is a 1.8-hour Money & Finance listen. rated 5.0/5 with 10 listener reviews. priced at $19.66 — above a single credit ($10.92/hour), so a credit saves you money. A quick, focused listen — good for squeezing value from a spare credit. Our Value Score of 0.5/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 1.8,
+    "valueScore": 0.45,
+    "costPerHour": 11.02,
+    "creditWorth": 1.32,
+    "adjustedValueScore": 1.08
+  },
+  {
     "asin": "2897366176",
     "title": "Le petit prince: Édition anniversaire [The Little Prince: Anniversary Edition]",
     "author": "Antoine de Saint-Exupéry",
@@ -558594,6 +560358,32 @@
     "valueScore": 0.39,
     "costPerHour": 12.74,
     "creditWorth": 1.55,
+    "adjustedValueScore": 0.27
+  },
+  {
+    "asin": "B0H4T6J5P3",
+    "title": "The Complete Fairy Tales (Translated)",
+    "author": "Charles Perrault",
+    "narrator": "Virtual Voice",
+    "runtimeMinutes": 107,
+    "price": 22.75,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/41oextoarpL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0H4T6J5P3",
+    "categories": [
+      "Literature & Fiction",
+      "Anthologies & Short Stories",
+      "Short Stories"
+    ],
+    "releaseDate": "2026-06-11",
+    "publisher": "Independently Published",
+    "description": "\"The Complete Fairy Tales (Translated)\" by Charles Perrault is a 1.8-hour Literature & Fiction listen. rated 5.0/5 with 1 listener reviews. priced at $22.75 — above a single credit ($12.64/hour), so a credit saves you money. Classics and literary fiction readers will appreciate the depth on offer. Our Value Score of 0.4/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 1.8,
+    "valueScore": 0.39,
+    "costPerHour": 12.76,
+    "creditWorth": 1.52,
     "adjustedValueScore": 0.27
   },
   {
@@ -578138,6 +579928,32 @@
     "costPerHour": 25.98,
     "creditWorth": 1.13,
     "adjustedValueScore": 0.26
+  },
+  {
+    "asin": "B0CJZF9YT5",
+    "title": "Contes africains, contes bamilekés racontés en nufi et traduits en francais [African tales, Bamileké tales told in Nufi and translated into French]",
+    "author": "Shck Tchamna",
+    "narrator": "Shck Tchamna, Shck Deukam, Mɑ̂fə Happi, Shwinao",
+    "runtimeMinutes": 50,
+    "price": 22.02,
+    "currency": "USD",
+    "starRating": 5,
+    "reviewCount": 1,
+    "coverImageUrl": "https://m.media-amazon.com/images/I/51Dry909xbL._SL500_.jpg",
+    "detailPageUrl": "https://www.amazon.com/dp/B0CJZF9YT5",
+    "categories": [
+      "Children's Audiobooks",
+      "Fairy Tales, Folk Tales & Myths",
+      "African"
+    ],
+    "releaseDate": "2023-10-09",
+    "publisher": "Resulam",
+    "description": "\"Contes africains, contes bamilekés racontés en nufi et traduits en francais [African tales, Bamileké tales told in Nufi and translated into French]\" by Shck Tchamna is a 0.8-hour Children's Audiobooks listen. rated 5.0/5 with 1 listener reviews. priced at $22.02 — above a single credit ($27.52/hour), so a credit saves you money. A quick, focused listen — good for squeezing value from a spare credit. Our Value Score of 0.2/10 weighs all of this for you. See the full credit-value breakdown on getcreditworth.com before you decide.",
+    "runtimeHours": 0.8,
+    "valueScore": 0.19,
+    "costPerHour": 26.42,
+    "creditWorth": 1.47,
+    "adjustedValueScore": 0.13
   },
   {
     "asin": "B07B1GBSSW",

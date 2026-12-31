@@ -109,7 +109,7 @@
       "B0DFDJ2WRH",
       "B0H7XR2Y24"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-history-audiobooks",
@@ -208,7 +208,7 @@
       "B0B8M2CLDB",
       "B0DC17CNXH"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-romance-audiobooks",
@@ -297,7 +297,7 @@
       "B07JCB9PM6",
       "B0HK57CS9N"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-science-fiction-for-credits",
@@ -336,7 +336,7 @@
       "B09ZMK3T7G",
       "B0HSSZ2J6P"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-mystery-for-credits",
@@ -375,7 +375,7 @@
       "B0HPDX17DP",
       "B0C1KLQ3QS"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-romance-for-credits",
@@ -414,7 +414,7 @@
       "B0F8W8P5P8",
       "B0HJHPWD7W"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-history-for-credits",
@@ -453,7 +453,7 @@
       "B00CZGI1O4",
       "B07LGFGPMJ"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-biography-for-credits",
@@ -492,7 +492,7 @@
       "B0CTNM4CTN",
       "B004Z4R1I6"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-business-for-credits",
@@ -518,6 +518,7 @@
       "B002V0RHIA",
       "0063097796",
       "B0FM56T6KH",
+      "B0H37MCTX5",
       "B00JQN221C",
       "B09PXFL4Q3",
       "B00K33KA7M",
@@ -528,10 +529,9 @@
       "B07C5KN45P",
       "B0D5RK2ZN6",
       "B0G51D1YR9",
-      "B00W354Y98",
-      "B07KRNNLFF"
+      "B00W354Y98"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-thriller-for-credits",
@@ -570,7 +570,7 @@
       "B0D75BN3W2",
       "B0D5TP5DPQ"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "slug": "best-classic-for-credits",
@@ -609,6 +609,6 @@
       "B0GGBZJ2HW",
       "B09MDJCX41"
     ],
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   }
 ]
